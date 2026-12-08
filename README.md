@@ -1,30 +1,30 @@
-# Hi 👋 I'm Oleh
+# Oleh, Odoo and Python developer
 
-## Backend Engineer — Python / FastAPI
+I build custom Odoo modules, connect Odoo to other systems, and write the FastAPI services behind them.
 
-I build production web apps with async Python — FastAPI, SQLAlchemy 2.0, PostgreSQL, Redis — and ship them full-stack with Vue/Nuxt 3, Docker and CI/CD. I care about clean modular architecture, typed code, and tests.
+### Selected work
 
-* 🌍 Based in Odesa, Ukraine
-* ✉️ [olehsofronov@gmail.com](mailto:olehsofronov@gmail.com)
-* ⚙️ Async backends · modular architecture · REST APIs · Telegram bots
-* 🤝 Open to collaboration and new opportunities
+**[Supplier Connector for Odoo 19](https://github.com/Dorstol/odoo-supplier-connector)** ([2-minute video](https://youtu.be/tEQDpw9KgYo))<br>
+Sends purchase orders to a supplier's API and brings back prices, stock and tracking numbers. If the supplier is
+down, orders wait in a queue: none is lost, none is placed twice. A demo project with its own FastAPI supplier and
+over 150 tests.
 
-### 🤖 Working with AI / LLMs
+**[Auto Parts for Odoo 19](https://github.com/Dorstol/odoo-auto-parts)** ([2-minute video](https://youtu.be/-eC2tPWc_QQ))<br>
+Search by any OEM or cross number, parts by vehicle, and a one-page quote with the customer's car and VIN.
+Originally built for a small parts reseller that ran on spreadsheets.
 
-I integrate large language models into real products and use AI coding assistants as part of my daily workflow:
+**[Tarot](https://github.com/Dorstol/tarot)**<br>
+A paid AI app: Claude writes the readings, users buy credits, and a failed reading returns the credit. FastAPI,
+PostgreSQL, Nuxt 3, over 170 tests.
 
-- **LLM integration** — Claude, OpenAI (GPT), Gemini, OpenRouter
-- **AI features** — content & text generation, interpretation, voice→text pipelines (AssemblyAI)
-- **AI-assisted development** — Claude Code & Cursor for design, code review and refactoring
+**[Dating app](https://github.com/Dorstol/dating)**<br>
+Real-time chat over WebSocket and Redis Pub/Sub, a Telegram bot and Telegram login. FastAPI, Vue 3, over 130 tests.
 
-Proof in code: **[tarot](https://github.com/Dorstol/tarot)** — LLM interpretations + credit billing · **[Dream-diary-bot](https://github.com/Dorstol/Dream-diary-bot)** — voice transcription + LLM analysis
+**[ShopForge API](https://github.com/Dorstol/shopforge-api)**<br>
+Online store backend: rotating refresh tokens, catalog, cart, Stripe Checkout, images in S3.
 
-### 🛠 Tech
+### Tools
 
-<p align="left">
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fastapi-colored.svg" width="36" height="36" alt="FastAPI" /></a><a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/django-colored-dark.svg" width="36" height="36" alt="Django" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a><a href="https://redis.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/redis-colored.svg" width="36" height="36" alt="Redis" /></a><a href="https://vuejs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vuejs-colored.svg" width="36" height="36" alt="Vue.js" /></a><a href="https://nuxt.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nuxtjs-colored.svg" width="36" height="36" alt="Nuxt" /></a><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" /></a><a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="36" height="36" alt="Linux" /></a>
-</p>
+Odoo 19 · Python · FastAPI · Django · SQLAlchemy · PostgreSQL · Redis · Claude and OpenAI APIs · Vue and Nuxt · Docker · GitHub Actions
 
-### 🔗 Socials
-
-<p align="left"> <a href="https://www.github.com/Dorstol" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/oleh-sofronov-102626208/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a></p>
+Based in Odesa, Ukraine. Open to freelance work.
